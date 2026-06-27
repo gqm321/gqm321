@@ -15,5 +15,5 @@
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 ### 📫 Let's Connect!
-- **Email:**[qiaomugu@nwafu.edu.cn](mailto:qiaomugu@nwafu.edu.cn)
+- **Email:**[gqm828@gmail.com](mailto:gqm828@gmail.com)
 
